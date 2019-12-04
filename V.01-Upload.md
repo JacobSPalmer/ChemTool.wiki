@@ -1,0 +1,3 @@
+# ChemTool V.01 Initial Upload
+
+This is the first upload of the ChemTool project that I am uploading. I started the tool a year ago when I was taking general coding classes at my university but as I have been able to get more advanced in OOP, the code has evolved a bit and I am able to confidently make it open-source. The project will be added to as I see fit and is more of a little pet project that I use to try and learn new Java and OOP techniques!
